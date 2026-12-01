@@ -361,7 +361,8 @@
     ],
     "Refining/Energy Infrastructure": [
       "RDS.A",
-      "RDS.B"
+      "RDS.B",
+      "ARAMCO"
     ],
     "Insurance/Risk Management": [
       "AON"
@@ -440,6 +441,12 @@
     ],
     "K-Beauty/Consumer Brands": [
       "BEAUT"
+    ],
+    "AI Safety/Regulation": [
+      "ANTHROPIC"
+    ],
+    "Humanoid Robotics/Export Control": [
+      "XPEV"
     ]
   },
   "history": [
@@ -1529,6 +1536,25 @@
         "removed": {}
       },
       "reasoning": "本週新聞呈現以下重要趨勢：(1)歐洲衛星產業崛起——新聞報導歐洲最大衛星工廠開設以對抗馬斯克Starlink，建議新增歐洲太空防禦類股票以平衡地緣政治風險；(2)韓國K-beauty品牌在全球熱銷，尤其亞馬遜黑五前夕銷售強勁，反映消費者轉向非美國品牌趨勢；(3)Anthropic上市後表現疲弱提醒AI IPO風險，但不足以移除既有AI芯片與基礎設施持股；(4)貿易戰升溫（美國對14國加關稅、特朗普威脅進一步行動）支撐防禦與能源相關股票；(5)芯片供應鏈地緣政治化加劇（美國限制中國AI芯片、歐洲衛星產業獨立化）強化既有半導體與防禦類股配置必要性；(6)機器人自動化1-2年內實現家務應用，確認自動化趨勢但現有XPEV與機器人類持股已涵蓋。建議審慎觀察歐洲太空防禦發展與K-beauty消費轉向，但保持核心AI芯片、防禦、能源持倉不變。"
+    },
+    {
+      "date": "2026-12-01",
+      "action": "update",
+      "changes": {
+        "added": {
+          "AI Safety/Regulation": [
+            "ANTHROPIC"
+          ],
+          "Humanoid Robotics/Export Control": [
+            "XPEV"
+          ],
+          "Refining/Energy Infrastructure": [
+            "ARAMCO"
+          ]
+        },
+        "removed": {}
+      },
+      "reasoning": "本週新聞呈現三大重要趨勢：(1) Anthropic股價突破$100，Jim Cramer表示「改變一切」，AI安全與監管成為市場焦點，建議將待上市的Anthropic納入「AI Safety/Regulation」新類別追蹤；(2) 中國限制人形機器人及底層技術出口，反映地緣政治風險升溫，現有XPEV已在清單中但應強化關注；(3) 沙特能源部長表示OPEC穩定但伊拉克考慮退出，加上中東地緣局勢升溫（荷台沙發射巡弋飛彈、荷姆茲海峽採礦事件），建議補充沙特阿美(ARAMCO)至「Refining/Energy Infrastructure」以平衡地緣能源風險敞口。其餘新聞涉及NVIDIA合規領導層調整、美中晶片制裁深化、亞馬遜AI軟體挑戰等，均屬既有追蹤主題延續。保守立場下，僅針對新興監管風險與地緣能源結構變化進行補充。"
     }
   ]
 }
