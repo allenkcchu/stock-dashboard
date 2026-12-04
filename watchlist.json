@@ -447,6 +447,25 @@
     ],
     "Humanoid Robotics/Export Control": [
       "XPEV"
+    ],
+    "Cryptography/Quantum Security": [
+      "CRWD",
+      "PANW",
+      "ZS"
+    ],
+    "Rare Earth Elements/Indonesia": [
+      "UUUU"
+    ],
+    "Commercial Space Launch": [
+      "RKLB",
+      "SPACE"
+    ],
+    "Prediction Markets Regulation": [
+      "HOOD",
+      "COIN"
+    ],
+    "Satellite Internet/Broadband": [
+      "RKLB"
     ]
   },
   "history": [
@@ -1555,6 +1574,35 @@
         "removed": {}
       },
       "reasoning": "本週新聞呈現三大重要趨勢：(1) Anthropic股價突破$100，Jim Cramer表示「改變一切」，AI安全與監管成為市場焦點，建議將待上市的Anthropic納入「AI Safety/Regulation」新類別追蹤；(2) 中國限制人形機器人及底層技術出口，反映地緣政治風險升溫，現有XPEV已在清單中但應強化關注；(3) 沙特能源部長表示OPEC穩定但伊拉克考慮退出，加上中東地緣局勢升溫（荷台沙發射巡弋飛彈、荷姆茲海峽採礦事件），建議補充沙特阿美(ARAMCO)至「Refining/Energy Infrastructure」以平衡地緣能源風險敞口。其餘新聞涉及NVIDIA合規領導層調整、美中晶片制裁深化、亞馬遜AI軟體挑戰等，均屬既有追蹤主題延續。保守立場下，僅針對新興監管風險與地緣能源結構變化進行補充。"
+    },
+    {
+      "date": "2026-12-04",
+      "action": "update",
+      "changes": {
+        "added": {
+          "Cryptography/Quantum Security": [
+            "CRWD",
+            "PANW",
+            "ZS"
+          ],
+          "Rare Earth Elements/Indonesia": [
+            "UUUU"
+          ],
+          "Commercial Space Launch": [
+            "RKLB",
+            "SPACE"
+          ],
+          "Prediction Markets Regulation": [
+            "HOOD",
+            "COIN"
+          ],
+          "Satellite Internet/Broadband": [
+            "RKLB"
+          ]
+        },
+        "removed": {}
+      },
+      "reasoning": "本週新聞呈現四大重要趨勢值得關注：(1) AI引發密碼學危機被稱為『大地震』，推動網路安全股票上漲，建議加強CRWD、PANW、ZS的監控力度；(2) 印尼發現超過2,000億美元稀土儲量，強化UUUU作為替代供應鏈的戰略重要性；(3) Nvidia CEO國會作證觸發國家安全辯論，確認晶片出口管制政策將持續影響衛星通訊和商業太空產業，RKLB和SPACE長期受惠；(4) 監管機構著手規範預測市場的激勵計劃和行銷實務，HOOD和COIN面臨政策風險但市場對此類平台需求持續。現有清單已涵蓋主要投資主題（半導體、防禦、能源、AI基礎設施、量子計算等），無需大幅調整，僅需強化對密碼學安全和監管風險的關注度。"
     }
   ]
 }
