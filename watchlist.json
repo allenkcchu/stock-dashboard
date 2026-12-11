@@ -479,6 +479,19 @@
     ],
     "GLP-1 Next Generation": [
       "LLY"
+    ],
+    "Cybersecurity/Quantum Threats": [
+      "CRWD",
+      "PANW",
+      "ZS"
+    ],
+    "Trade Policy/China Competition": [
+      "COST",
+      "MSFT",
+      "GOOG"
+    ],
+    "Tokenized Securities/Blockchain Infrastructure": [
+      "COIN"
     ]
   },
   "history": [
@@ -1641,6 +1654,34 @@
         "removed": {}
       },
       "reasoning": "本週新聞呈現四大新增趨勢：(1)量子威脅升級—Binance因量子恐慌轉移$15億比特幣，密碼學與量子安全成迫切需求，強化CRWD、PANW、ZS優先度；(2)預測市場規管推進—Kalshi準備向最高法院上訴，紐約市議會12月14日舉行聽證會，政策不確定性上升；(3)商業航天融資加速—Blue Origin獲首筆外部融資估值$140億、SpaceX股份價值飆升、中國太空外交擴張，SPACE與RKLB商業化前景確立；(4)Eli Lilly次世代肥胖藥領先Zepbound臨床試驗，強化LLY在GLP-1領域的競爭優勢。AMD中國監管風險與Nvidia律師證詞雖為新聞，但屬現有趨勢內，無需新增。聯邦升息預期與利率政策為既知風險，對現有清單已適當覆蓋。"
+    },
+    {
+      "date": "2026-12-11",
+      "action": "update",
+      "changes": {
+        "added": {
+          "Quantum Security Threats": [
+            "CRWD",
+            "PANW",
+            "ZS"
+          ],
+          "Cybersecurity/Quantum Threats": [
+            "CRWD",
+            "PANW",
+            "ZS"
+          ],
+          "Trade Policy/China Competition": [
+            "COST",
+            "MSFT",
+            "GOOG"
+          ],
+          "Tokenized Securities/Blockchain Infrastructure": [
+            "COIN"
+          ]
+        },
+        "removed": {}
+      },
+      "reasoning": "本週新聞反映四大重要趨勢：(1)量子威脅升溫——白宮網安主任提名人指威脅達史上最高，結合「Quantumania」報導強調量子電腦對數位安全的威脅，CRWD、PANW、ZS等量子密碼學相關股票重要性提升；(2)地緣政治緩解——伊朗戰爭緩和推升油價下跌，降低能源風險溢價；(3)中美AI競爭——新聞明確指出「中國AI模型失利，美國競爭對手勝出」，MSFT、GOOG在主權AI模型和芯片獨立性優勢突出，COST受惠於科技基礎建設支出；(4)代幣化證券新興——Nasdaq與Cboe推進華爾街進入代幣化證券，COIN作為區塊鏈基礎設施受惠。Nvidia領導層風險（CEO Huang困擾）和芯片出口管制法案受阻等新聞已納入現有追蹤，無需新增。預測市場規管風險持續存在但未有突破性進展。現有清單對防禦性配置、核能、AI基礎設施的覆蓋仍充分，無需移除。"
     }
   ]
 }
