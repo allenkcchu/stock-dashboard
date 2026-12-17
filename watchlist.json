@@ -503,6 +503,19 @@
       "EXC",
       "DUK",
       "NEE"
+    ],
+    "AI Cybersecurity/Infrastructure Risk": [
+      "SCHW"
+    ],
+    "Cancer Immunotherapy/Individualized Medicine": [
+      "MRNA",
+      "MRK"
+    ],
+    "EV Supply Chain/Manufacturing": [
+      "FSR"
+    ],
+    "AI Agent Enterprise Deployment": [
+      "JPM"
     ]
   },
   "history": [
@@ -1724,6 +1737,29 @@
         }
       },
       "reasoning": "本週新聞呈現三項重要調整信號：(1)Principal 401(k)系統中斷引發企業營運風險，建議新增退休金基礎設施類股以追蹤系統性風險；(2)印度Microsoft全球中斷事件凸顯雲端服務可靠性風險，需特別監控MSFT相關風險；(3)德州數據中心需求可能使電網負荷增加3倍，明確指出能源基礎設施瓶頸，建議新增公用事業龍頭以追蹤電網承載力議題；(4)OpenAI、Google AI Agent競爭激化，代表AI軟體層新競爭格局；(5)Stellantis北美生產削減和郵輪股無新聞催化，作為短期調整移除。Oracle財報超預期（雲端收入增長80%）和Nvidia股價回調均在既有清單追蹤中，無需新增。整體而言，聚焦於新興基礎設施風險和系統性營運中斷議題的補強。"
+    },
+    {
+      "date": "2026-12-17",
+      "action": "update",
+      "changes": {
+        "added": {
+          "AI Cybersecurity/Infrastructure Risk": [
+            "SCHW"
+          ],
+          "Cancer Immunotherapy/Individualized Medicine": [
+            "MRNA",
+            "MRK"
+          ],
+          "EV Supply Chain/Manufacturing": [
+            "FSR"
+          ],
+          "AI Agent Enterprise Deployment": [
+            "JPM"
+          ]
+        },
+        "removed": {}
+      },
+      "reasoning": "本週新聞反映多項新興趨勢：(1) Charles Schwab因網路安全事件導致Thinkorswim中斷，凸顯金融科技基礎設施的網路風險，建議將其加入AI網路安全監控；(2) Moderna與Merck的個人化癌症疫苗試驗進展，代表生物科技創新方向，兩檔應納入追蹤；(3) Volkswagen與Scout Motors合作建廠彰顯EV供應鏈重組，FSR應強化關注；(4) JPMorgan超高淨值客戶端部署AI代理團隊，象徵企業AI應用加速落地；(5) 中國對歐盟罰款、伊朗攻擊油輪、地緣政治升溫等新聞與現有防禦/能源清單相符，無需新增；(6) OpenAI融資IPO籌備、Anthropic語音功能發布等AI競賽加劇，支持現有AI相關持股。整體而言，本週新聞未出現足以推翻現有清單的結構性反轉，僅補強針對金融基礎設施韌性、醫療創新細分領域、以及企業AI部署深度的監控。"
     }
   ]
 }
