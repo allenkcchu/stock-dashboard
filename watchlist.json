@@ -516,6 +516,30 @@
     ],
     "AI Agent Enterprise Deployment": [
       "JPM"
+    ],
+    "AI Export Control/Geopolitical Risk": [
+      "NVDA",
+      "AVGO",
+      "INTC"
+    ],
+    "AI Cybersecurity/Infrastructure Defense": [
+      "MSFT",
+      "CRWD",
+      "PANW"
+    ],
+    "Commercial Space Launch Funding": [
+      "SPACE",
+      "RKLB"
+    ],
+    "Anthropic/Sovereign AI Models": [
+      "ANTHROPIC"
+    ],
+    "Art/Collectibles/Alternative Assets": [
+      "BX"
+    ],
+    "Tax-Efficient Investing/Volatility": [
+      "BLK",
+      "SCHW"
     ]
   },
   "history": [
@@ -1760,6 +1784,40 @@
         "removed": {}
       },
       "reasoning": "本週新聞反映多項新興趨勢：(1) Charles Schwab因網路安全事件導致Thinkorswim中斷，凸顯金融科技基礎設施的網路風險，建議將其加入AI網路安全監控；(2) Moderna與Merck的個人化癌症疫苗試驗進展，代表生物科技創新方向，兩檔應納入追蹤；(3) Volkswagen與Scout Motors合作建廠彰顯EV供應鏈重組，FSR應強化關注；(4) JPMorgan超高淨值客戶端部署AI代理團隊，象徵企業AI應用加速落地；(5) 中國對歐盟罰款、伊朗攻擊油輪、地緣政治升溫等新聞與現有防禦/能源清單相符，無需新增；(6) OpenAI融資IPO籌備、Anthropic語音功能發布等AI競賽加劇，支持現有AI相關持股。整體而言，本週新聞未出現足以推翻現有清單的結構性反轉，僅補強針對金融基礎設施韌性、醫療創新細分領域、以及企業AI部署深度的監控。"
+    },
+    {
+      "date": "2026-12-21",
+      "action": "update",
+      "changes": {
+        "added": {
+          "AI Export Control/Geopolitical Risk": [
+            "NVDA",
+            "AVGO",
+            "INTC"
+          ],
+          "AI Cybersecurity/Infrastructure Defense": [
+            "MSFT",
+            "CRWD",
+            "PANW"
+          ],
+          "Commercial Space Launch Funding": [
+            "SPACE",
+            "RKLB"
+          ],
+          "Anthropic/Sovereign AI Models": [
+            "ANTHROPIC"
+          ],
+          "Art/Collectibles/Alternative Assets": [
+            "BX"
+          ],
+          "Tax-Efficient Investing/Volatility": [
+            "BLK",
+            "SCHW"
+          ]
+        },
+        "removed": {}
+      },
+      "reasoning": "本週新聞呈現四大重要趨勢值得關注：(1)AI出口管制升溫—眾議院通過AI出口管制法案，Nvidia因信任危機面臨監管風險，建議強化AI芯片出口管制類別；(2)AI網絡安全威脅升級—微軟CEO警告企業需應對「永久稅」級別的網絡防御成本，強化網絡安全相關投資；(3)商業航天融資加速—SpaceX股票早於預期上市，表明商業太空產業融資環境改善；(4)Anthropic納入Nasdaq-100—新興AI安全公司進入主流指數，主權AI模型競爭加劇。另政策面：預測市場法案限制恐怖融資相關合約（影響HOOD、COIN），年度國防法案首次失敗（防務類需監控）。藝術品拍賣創紀錄顯示另類資產受追捧，10年期美債收益率突破5%反映利率環保政策環境。現有清單已涵蓋主要投資主題（半導體、防務、空間、核能、新能源等），新增趨勢主要為監管/地緣政治風險升級和AI安全新興機會，無需移除既有持股。"
     }
   ]
 }
