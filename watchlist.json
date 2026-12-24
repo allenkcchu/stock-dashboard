@@ -467,7 +467,9 @@
     "Quantum Security Threats": [
       "CRWD",
       "PANW",
-      "ZS"
+      "ZS",
+      "MU",
+      "STX"
     ],
     "Commercial Space Funding": [
       "SPACE",
@@ -540,6 +542,16 @@
     "Tax-Efficient Investing/Volatility": [
       "BLK",
       "SCHW"
+    ],
+    "Voice AI/Enterprise": [
+      "OPENAI_PENDING"
+    ],
+    "Agricultural Policy/Farm Safety": [
+      "MON",
+      "CF"
+    ],
+    "Cybersecurity/AI Defense": [
+      "CRWD"
     ]
   },
   "history": [
@@ -1818,6 +1830,30 @@
         "removed": {}
       },
       "reasoning": "本週新聞呈現四大重要趨勢值得關注：(1)AI出口管制升溫—眾議院通過AI出口管制法案，Nvidia因信任危機面臨監管風險，建議強化AI芯片出口管制類別；(2)AI網絡安全威脅升級—微軟CEO警告企業需應對「永久稅」級別的網絡防御成本，強化網絡安全相關投資；(3)商業航天融資加速—SpaceX股票早於預期上市，表明商業太空產業融資環境改善；(4)Anthropic納入Nasdaq-100—新興AI安全公司進入主流指數，主權AI模型競爭加劇。另政策面：預測市場法案限制恐怖融資相關合約（影響HOOD、COIN），年度國防法案首次失敗（防務類需監控）。藝術品拍賣創紀錄顯示另類資產受追捧，10年期美債收益率突破5%反映利率環保政策環境。現有清單已涵蓋主要投資主題（半導體、防務、空間、核能、新能源等），新增趨勢主要為監管/地緣政治風險升級和AI安全新興機會，無需移除既有持股。"
+    },
+    {
+      "date": "2026-12-24",
+      "action": "update",
+      "changes": {
+        "added": {
+          "Voice AI/Enterprise": [
+            "OPENAI_PENDING"
+          ],
+          "Quantum Security Threats": [
+            "MU",
+            "STX"
+          ],
+          "Agricultural Policy/Farm Safety": [
+            "MON",
+            "CF"
+          ],
+          "Cybersecurity/AI Defense": [
+            "CRWD"
+          ]
+        },
+        "removed": {}
+      },
+      "reasoning": "本週新聞呈現多個重要產業趨勢演進：(1)語音AI成為新競爭焦點，OpenAI、Anthropic與Meta爭奪用戶，建議追蹤OPENAI_PENDING；(2)量子計算威脅升溫，Bitcoin四年週期面臨挑戰，Anthropic研究暫時舒緩市場擔憂，建議將MU和STX納入「Quantum Security Threats」以監控記憶體晶片風險；(3)川普簽署農業法案強化農業安全網，農業政策成為新議題，建議新增農業相關追蹤；(4)AI加速網路攻擊，專家警告2027年威脅加劇，現有網安持股充分但可加強CRWD監控。現有清單對AI芯片出口管制、地緣政治能源張力、空間防禦等核心趨勢覆蓋完整，無需移除任何持股。"
     }
   ]
 }
