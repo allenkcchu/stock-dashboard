@@ -361,7 +361,8 @@
       "ARAMCO"
     ],
     "Insurance/Risk Management": [
-      "AON"
+      "AON",
+      "UNH"
     ],
     "Prediction Markets": [
       "HOOD",
@@ -551,7 +552,22 @@
       "CF"
     ],
     "Cybersecurity/AI Defense": [
-      "CRWD"
+      "CRWD",
+      "PANW",
+      "ZS"
+    ],
+    "Central Bank Digital Currency/Financial System Risk": [
+      "JPM"
+    ],
+    "Home Energy Efficiency/Climate Tech": [
+      "LIN"
+    ],
+    "Copper/Critical Materials Supply Chain": [
+      "FCX"
+    ],
+    "Tariff/Trade Policy Impact": [
+      "F",
+      "GM"
     ]
   },
   "history": [
@@ -1854,6 +1870,38 @@
         "removed": {}
       },
       "reasoning": "本週新聞呈現多個重要產業趨勢演進：(1)語音AI成為新競爭焦點，OpenAI、Anthropic與Meta爭奪用戶，建議追蹤OPENAI_PENDING；(2)量子計算威脅升溫，Bitcoin四年週期面臨挑戰，Anthropic研究暫時舒緩市場擔憂，建議將MU和STX納入「Quantum Security Threats」以監控記憶體晶片風險；(3)川普簽署農業法案強化農業安全網，農業政策成為新議題，建議新增農業相關追蹤；(4)AI加速網路攻擊，專家警告2027年威脅加劇，現有網安持股充分但可加強CRWD監控。現有清單對AI芯片出口管制、地緣政治能源張力、空間防禦等核心趨勢覆蓋完整，無需移除任何持股。"
+    },
+    {
+      "date": "2026-12-28",
+      "action": "update",
+      "changes": {
+        "added": {
+          "Cybersecurity/AI Defense": [
+            "CRWD",
+            "PANW",
+            "ZS"
+          ],
+          "Central Bank Digital Currency/Financial System Risk": [
+            "JPM"
+          ],
+          "Home Energy Efficiency/Climate Tech": [
+            "LIN"
+          ],
+          "Copper/Critical Materials Supply Chain": [
+            "FCX"
+          ],
+          "Tariff/Trade Policy Impact": [
+            "F",
+            "GM"
+          ],
+          "Insurance/Risk Management": [
+            "UNH",
+            "AON"
+          ]
+        },
+        "removed": {}
+      },
+      "reasoning": "本週新聞反映三個關鍵新趨勢：(1) AI驅動的網路攻擊升溫成為2027主要風險，特別是針對金融體系和中央銀行的攻擊威脅，強化網路安全防禦需求；(2) 川普宣佈將對加拿大汽車零件關稅提高至50%，以及出口管制法案相關政策，對汽車製造商造成直接衝擊；(3) 銅礦投資缺口達3,320億美元，能源效率和電動化投資需求持續；(4) 美國預測市場監管勝利和中央銀行系統風險凸顯金融穩定性顧慮。現有清單已涵蓋大部分AI、晶片、能源、防禦等核心主題，無需刪除，但應加強網路安全、貿易政策敏感股票的關注。"
     }
   ]
 }
