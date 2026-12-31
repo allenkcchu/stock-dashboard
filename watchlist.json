@@ -568,6 +568,21 @@
     "Tariff/Trade Policy Impact": [
       "F",
       "GM"
+    ],
+    "Tariff Impact/Trade Policy": [
+      "FCX",
+      "F",
+      "GM",
+      "COST"
+    ],
+    "Cybersecurity/Banking Infrastructure": [
+      "JPM"
+    ],
+    "Chip Manufacturing/OpenAI Infrastructure": [
+      "BROADCOM"
+    ],
+    "Commercial Real Estate Opportunity": [
+      "BXP"
     ]
   },
   "history": [
@@ -1902,6 +1917,31 @@
         "removed": {}
       },
       "reasoning": "本週新聞反映三個關鍵新趨勢：(1) AI驅動的網路攻擊升溫成為2027主要風險，特別是針對金融體系和中央銀行的攻擊威脅，強化網路安全防禦需求；(2) 川普宣佈將對加拿大汽車零件關稅提高至50%，以及出口管制法案相關政策，對汽車製造商造成直接衝擊；(3) 銅礦投資缺口達3,320億美元，能源效率和電動化投資需求持續；(4) 美國預測市場監管勝利和中央銀行系統風險凸顯金融穩定性顧慮。現有清單已涵蓋大部分AI、晶片、能源、防禦等核心主題，無需刪除，但應加強網路安全、貿易政策敏感股票的關注。"
+    },
+    {
+      "date": "2026-12-31",
+      "action": "update",
+      "changes": {
+        "added": {
+          "Tariff Impact/Trade Policy": [
+            "FCX",
+            "F",
+            "GM",
+            "COST"
+          ],
+          "Cybersecurity/Banking Infrastructure": [
+            "JPM"
+          ],
+          "Chip Manufacturing/OpenAI Infrastructure": [
+            "BROADCOM"
+          ],
+          "Commercial Real Estate Opportunity": [
+            "BXP"
+          ]
+        },
+        "removed": {}
+      },
+      "reasoning": "本週新聞呈現三大新趨勢值得加入追蹤：(1) Trump關稅政策衝擊——銅價大漲、汽車產業受壓、零售成本上升，FCX(銅)、F/GM(汽車)、COST(零售)應強化監控；(2) 亞洲銀行網路攻擊浪潮——JPM等金融機構面臨基礎設施風險，需關注金融服務防護；(3) OpenAI晶片供應鏈機會——Broadcom獲Oracle $15.7B訂單，代表AI晶片代工成為新戰場；(4) 商業房地產復甦信號——新聞明確提及2027投資機會。現有清單已涵蓋能源、核電、防禦、AI基礎設施等核心主題，本週無明顯產業反轉或利空需要移除現有持倉。GLP-1藥物競爭加劇、餐飲破產潮等議題已在清單內相關類別涵蓋。"
     }
   ]
 }
